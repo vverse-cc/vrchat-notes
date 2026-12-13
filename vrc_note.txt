@@ -1,5 +1,68 @@
 VRChat 每月更新筆記
-最後更新：尚未更新
-首次更新預定：2026-12-31
+最後更新：2026-12-13
+說明：此檔案在每月最後一天更新，最新月份放在最上方，並保留歷月筆記。2026 年 10 月與 11 月為首次寫入的回顧筆記。
 
-說明：此檔案將在每月最後一天更新，最新月份放在最上方，並保留歷月筆記。
+==================================================
+VRChat 2026 年 11 月更新筆記
+
+新增功能
+- 2026-11-24｜2026.4.2「Live Now」改版：即時 instance 依主題分區呈現，可先看人數、語言與部分玩家頭像，也更容易找到朋友與群組活動。
+- 2026-11-24｜Instance 建立流程更新：所有玩家都能命名 instance，不再需要 VRC+；可加說明、語言、類別與最多 3 個 vibe，並記住上次設定。
+- 2026-11-24｜Public Instance Ownership：公開 instance 建立者成為 owner，可管理玩家、調整內容設定與關閉 instance；owner 離開後權限不轉移。
+- 2026-11-24｜Quick Menu「Here」頁面改版：玩家清單空間更大，新增 instance 詳細資料／內容設定頁與字母排序模式。
+- 2026-11-24｜World Upvotes：世界新增 Like／Dislike；Dislike 不公開，資料將用於未來推薦改善。
+- 2026-11-24｜Direct Arm Control：Desktop 玩家可拖曳滑鼠中鍵控制單手或雙手；先以實驗方式逐步推出。
+- 2026-11-24｜UI 色票更新：新增預設色票，也可切回 Legacy Teal。
+- 2026-11-19｜Unity 6 SDK 進入 Open Beta：SDK 3.11.0-beta.1、Unity 6000.0.67f1、Creator Companion 2.5.0-beta.3；仍為 Built-in Render Pipeline，升級前需備份專案。
+
+更新內容
+- 2026-11-16｜2026.4.1p3：進一步緩解 Quest 音訊遺失問題，並包含安全與資安修正。
+- 2026-11-24｜2026.4.2 其他修正：Safety Center 顯示受處分內容、iOS 原生 News 頁面、Face Tracking 不同步修正、Windows Smart App Control 程式碼簽署調整。
+- 2026-11-19｜Creator Economy 付款更新：銀行轉帳已支援美國、土耳其、法國、英國、立陶宛、德國、馬來西亞、加拿大、巴西、澳洲、荷蘭、愛沙尼亞與塞爾維亞，不再一定需要 PayPal。
+
+大型活動／活動預告
+- 至 2026-11-02 14:00 PT｜Spookality 2026 得獎世界與 Avatar 展示列結束。
+- 2026-11-13 至 2026-11-15｜BLAST Rainbow Six Siege Osaka Major 可在 VRChat 觀看季後賽，參加者可獲得 E-Sports Headset 配件。
+- 2026-11-25 至 2027-01-04｜Holiday Gifting Extravaganza 回歸：社群里程碑、個人送禮獎勵與 instance Hype Train，活動至 2027 年 1 月 4 日。
+- 預告｜NYE2027 海報、音樂場地 Logo、影片與攤位投稿截止時間為 2026-12-04 12:00 PT。
+
+來源
+- https://docs.vrchat.com/docs/vrchat-202642.md
+- https://docs.vrchat.com/docs/vrchat-202641p3.md
+- https://ask.vrchat.com/t/developer-update-19-november-2026/49409
+- https://store.steampowered.com/news/app/438100/view/708914425087656338
+- https://store.steampowered.com/news/app/438100
+
+==================================================
+VRChat 2026 年 10 月更新筆記
+
+新增功能
+- 2026-10-02｜2026.3.3 Desktop HUD：Desktop 玩家新增可點擊 HUD，按住 TAB 可釋放游標操作，也能選取玩家、傳送門、道具與 prints；可自訂或完全關閉。
+- 2026-10-02｜鍵盤改版：可自由移動、縮放與停靠，新增依本機輸入紀錄產生的下一個詞預測；紀錄不上传，Streamer Mode 與密碼欄位會自動停用建議。
+- 2026-10-02｜News 模組：可在 VRChat 內接收 patch notes、商店與世界相關新聞，Quick Menu 會顯示未讀新聞輪播。
+- 2026-10-02｜行動商店與個人檔案裝飾：Android／iOS 商店上線，Shop 新增 Profile Decorations 區，可單獨購買裝飾品。
+- 2026-10-02｜Looks 改進：每個 Avatar 會記住上次穿著的 Look；Accessory 可在購買前進入編輯器試用與調整。
+- 2026-10-28｜2026.4.1 Safety Center：可查看帳號狀態、違規原因與目前處分；官方方向是讓處分更偏向功能層級，而非一律帳號層級。
+- 2026-10-28｜Face Tracking 更新：102 個 Unified Expressions 數值可同步且不占用 synced parameter budget，支援 OSC 與 webcam 表情；Avatar Descriptor 新增 Face Tracking 區。
+- 2026-10-28｜登入／註冊流程改版：PC 可用 VRChat 手機 App 掃 QR code 登入，依平台支援 Steam、Meta、Pico、Google、Discord，並可在 App 內建立帳號與切換帳號。
+- 2026-10-08｜新增印尼語介面本地化。
+
+更新內容
+- 2026-10-02｜VRChat client 升級至 Unity 6 正式版；當時官方明確提醒 SDK 專案不要升級至 Unity 6，需等 SDK 準備完成。
+- 2026-10-28｜2026.4.1 與舊版不具網路相容性，未更新玩家無法加入同一 instance。
+- 2026-10-28｜遠端玩家碰撞形狀改為 capsule；新增 OSCQuery /avatar/name endpoint；Accessory 可封存；websocket 連線穩定性改善。
+- 2026-10-28｜新使用者 Personal Space 預設改為 Off；以名稱對應跨平台 synced parameters 的變更暫時撤回。
+
+大型活動／其他值得注意
+- 2026-10-16 起｜Spookality 2026「Camp Whispering Screams」登場：恐怖主題世界／Avatar jam 得獎作品展示至 11 月 2 日，10 月 24 日有 Twitch 頒獎展示，10 月 31 日有 DJ 活動；主題商店內容至 12 月 18 日。
+- 至 2026-10-25｜Cosmic Princess Kaguya! 合作商店組合包販售結束，該合作自 9 月 24 日開始。
+- 2026-10-06｜AI 使用政策更新：Creator Guidelines 明確禁止誤導或不準確的縮圖，包括 AI 生成縮圖，並展開一週社群問卷。
+- 2026-10-28｜AI 政策結論：官方表示不新增通用「AI-generated」標籤或 AI 篩選器，優先推動世界 Like／Dislike 與多圖 gallery；騷擾他人使用或不使用工具仍屬騷擾行為。
+
+來源
+- https://docs.vrchat.com/docs/vrchat-202633.md
+- https://docs.vrchat.com/docs/vrchat-202641.md
+- https://ask.vrchat.com/t/developer-update-8-october-2026/49095
+- https://store.steampowered.com/news/app/438100/view/669505296465396763
+- https://ask.vrchat.com/t/regarding-ai-usage-on-vrchat/49058
+- https://ask.vrchat.com/t/where-were-landing-on-ai-in-vrchat/49178
