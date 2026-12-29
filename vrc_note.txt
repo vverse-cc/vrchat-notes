@@ -1,6 +1,43 @@
 VRChat 每月更新筆記
-最後更新：2026-12-13
-說明：此檔案在每月最後一天更新，最新月份放在最上方，並保留歷月筆記。2026 年 10 月與 11 月為首次寫入的回顧筆記。
+最後更新：2026-12-29
+說明：此檔案在每月 29 日更新（2 月只有 28 天的年份改於 2 月 28 日），最新月份放在最上方，並保留歷月筆記。2026 年 10 月與 11 月為首次寫入的回顧筆記。
+
+==================================================
+VRChat 2026 年 12 月更新筆記
+
+新增功能
+- 2026-12-03｜Soba 進入 Closed Beta：新世界腳本系統與 Udon 並行運行，首批超過 100 名測試者；目前不開放申請，功能穩定後預計擴大為 Open Beta，現有 Udon 世界不受影響。
+- 2026-12-03｜Extra World Voice Controls 實驗中：SDK 測試讓世界偵測玩家說話音量（不取得說話內容）、調整語音 lowpass filter 與 2D／3D spatial blend；官方明言仍可能變更，不保證以目前形式推出。
+- 2026-12-08 至 2026-12-11｜Direct Arm Control 由實驗改為向所有 Desktop 玩家推出；2026.4.2p3 修正部分玩家仍無法啟用的問題，官方表示此時所有人應可使用。
+- 2026-12-11｜World AI Usage 標籤正式推出：SDK 3.10.7 上傳或更新世界時須選 AI Assets、AI Code、Other AI 或 No AI，並可填寫最多 512 字的 AI 使用說明；標籤會顯示於 client、網站與行動 App 的世界詳細頁，可在 SDK 修改而不必重新上傳，網站編輯功能日後加入。
+- 預告（2026-12-17 公告）｜三項功能預計 2027 年 1 月、最遲 2 月推出：全多執行緒的 New Voice Audio Stack，減少重型 Avatar 或延遲尖峰造成的語音中斷；VRC+ 使用者可貼上或拖放 PC 圖片轉成 Prints、Profile Images、Emoji 或 Stickers；SDK Computed Performance Ranks 可依 build 後結果估算 Avatar performance rank 與壓縮／未壓縮大小。
+
+更新內容
+- 2026-12-03｜2026.4.2p1：恢復建立 instance 時鎖定／解鎖 Group+ portal；原生 OSC 眼部追蹤可與完整 Face Tracking 同時使用並更精確指定視線；修正 Quest 在記憶體壓力下失去音訊、重型 Udon 網路／大量 pickup 世界的效能退化、非拉丁語系群組名稱截斷等問題；Safety Center 新增顯示使用者圖片限制。
+- 2026-12-08｜2026.4.2p2：修正已讀／已清除通知在下一工作階段重現，並讓其他平台的通知處理同步回 client（群組、審核、經濟等部分通知除外）；另修正 VR 玩家加入 HUD 與多項崩潰／穩定性問題。已知問題：beta SDK 3.11.0-beta.1 的 VRCPlayerApi.DetachTransformFromBone 在此版本無法運作，待下一次 SDK 更新恢復。
+- 2026-12-11｜2026.4.2p3：除 AI Usage 顯示外，修正限定特定角色的 group instance 仍讓所有群組成員加入、通知加入群組時載入圖示不停轉、Direct Arm Control 相關問題，並包含安全與穩定性改善。
+
+大型活動／活動預告
+- 2026-11-25 至 2027-01-04｜Holiday Gifting Extravaganza 持續進行；12 月 3 日官方補充 Hype Train 三階段獎勵（instance 內 5／10／15 份禮物），完成全部任務可得 Baker Extraordinaire Badge 與 2027 年 1 月發放的 5,000 VRChat Credits。
+- 2026-12-05、12-12、12-19｜Hatsune Miku YOZORA PROGRAM 免費演出，每日 00:00、05:00、13:00 UTC（台灣時間 08:00、13:00、21:00）；活動世界與商店內容至 12 月 20 日，PC、Quest 與 iOS／Android 均可參加，不需 VR 頭戴裝置。
+- 2026-12-26 21:00 JST（台灣時間 20:00）｜Cosmic Princess Kaguya!「Tsukuyomi Kansha-sai: Mecha-Uma Pancake Party」免費演出，Kaguya、Iroha、Yachiyo 與特別來賓 Black onyX 登場；官方 Steam 公告表示所有平台均可觀看、不需 VR。
+- 預告｜2026-12-31 23:40 ET（2027-01-01 12:40 台灣時間）VRChat NYE 2027：bbno$ 與特別來賓 Ironmouse 免費跨年演出，場地為 Y2K／Frutiger Aero 風格新世界，另有全日社群內容串流、攤位、海報與塗鴉；12 月 31 日全天可在特殊清單找到該世界，PC、Quest、iOS／Android 均可參加。NYE 海報、場地 Logo 與影片投稿期限已延至 2026-12-11 12:00 PT。
+
+其他值得注意
+- 2026-12-11｜AI 政策再調整（第三方報導官方 X 公告）：Avatar Marketplace 暫停處理生成式 AI Avatar，同時推出上述世界 AI 使用標籤；這不是全平台禁止 AI 內容，官方稱兩者都是第一步、政策仍會演變。
+- 2026-12-26｜Steam 同時在線人數達 89,979，據第三方引述 SteamDB 資料為 VRChat 在 Steam 的歷史新高；此數字只計 Steam，不含 Quest 與行動裝置，且當日同有 Cosmic Princess Kaguya! 演出，無法單憑此數字確認因果。
+
+來源
+- https://ask.vrchat.com/t/developer-update-3-december-2026/49498
+- https://ask.vrchat.com/t/developer-update-17-december-2026/49720
+- https://docs.vrchat.com/docs/vrchat-202642p1
+- https://docs.vrchat.com/docs/vrchat-202642p2.md
+- https://docs.vrchat.com/docs/vrchat-202642p3
+- https://store.steampowered.com/news/app/438100/view/680768739393668743
+- https://store.steampowered.com/news/app/438100/view/448834719639931052
+- https://store.steampowered.com/news/app/438100/view/737064457493021217
+- https://www.aigamer.gg/news/vrchat-ai-usage-labels-worlds-avatar-marketplace
+- https://www.metaversewatcher.io/vrchat-steam-record-89979-concurrent-players/
 
 ==================================================
 VRChat 2026 年 11 月更新筆記
